@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Version: 1.1.2](https://img.shields.io/badge/Version-1.1.2-cyan.svg)](./package.json)
 [![Token Economy](https://img.shields.io/badge/Token_Savings-Up_to_90%25-emerald.svg)](#)
-[![4-Skill Ecosystem](https://img.shields.io/badge/Ecosystem-architect_%2B_builder_%2B_visualizer_%2B_refactor-purple.svg)](https://github.com/Leo-Cavalli/repo-visualizer)
+[![5-Skill Ecosystem](https://img.shields.io/badge/Ecosystem-architect_%2B_builder_%2B_visualizer_%2B_refactor_%2B_security-purple.svg)](https://github.com/Leo-Cavalli/repo-visualizer)
 
 **Cut up to 90% of context-reading tokens, eliminate architectural guesswork, and enable instant incremental code auditing with AI.**  
 `repo-builder` is an **ultra-lightweight Open Source Skill (~280 tokens)** for AI Agents (Google Antigravity, Gemini CLI, Claude Code, Cursor, Windsurf, Cline). It instructs the AI to annotate source files at **Write-Time** with semantic **`@arch:*`** comments, incremental dirty-bit state **`@arch:status` (`pending` / `modified` → `read`)**, and transversal impact checks before editing shared symbols.
@@ -68,12 +68,13 @@ git clone https://github.com/Leo-Cavalli/repo-builder.git ~/.gemini/skills/repo-
 
 ---
 
-## 🤝 The 4-Skill Ecosystem
+## 🤝 The 5-Skill Ecosystem
 
-1. **[`repo-architect`](https://github.com/Leo-Cavalli/repo-architect):** Preventive Clean Architecture, Deep Modules, `.arch-fitness.json` & Dual-Axis CLI.
+1. **[`repo-architect`](https://github.com/Leo-Cavalli/repo-architect):** Preventive Clean Architecture, Deep Modules, `.arch-fitness.json`, `i18n`, `Security by Design` & Dual-Axis CLI.
 2. **`repo-builder`:** Write-time `@arch:*` indexing, incremental state & transversal impact checks.
 3. **[`repo-visualizer`](https://github.com/Leo-Cavalli/repo-visualizer):** Bilingual (`EN`/`PT-BR`) C4 (C1–C4), ERD, UML, arc42/PDF Dashboard + standalone LLM Prompt Builder.
 4. **[`repo-refactor`](https://github.com/Leo-Cavalli/repo-refactor):** On-demand surgical refactoring in Risk Waves (`W0`–`W3`) with Characterization Tests & Autonomy Boundaries.
+5. **[`repo-security`](https://github.com/Leo-Cavalli/repo-security):** On-demand autonomous OWASP Web/LLM/Supply-Chain auditor, STRIDE Threat Modeling & Standalone Remediation Prompt.
 
 ---
 

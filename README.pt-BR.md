@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Version: 1.1.2](https://img.shields.io/badge/Version-1.1.2-cyan.svg)](./package.json)
 [![Token Economy](https://img.shields.io/badge/Token_Savings-Up_to_90%25-emerald.svg)](#)
-[![4-Skill Ecosystem](https://img.shields.io/badge/Ecosystem-architect_%2B_builder_%2B_visualizer_%2B_refactor-purple.svg)](https://github.com/Leo-Cavalli/repo-visualizer)
+[![Ecossistema 5 Skills](https://img.shields.io/badge/Ecosystem-architect_%2B_builder_%2B_visualizer_%2B_refactor_%2B_security-purple.svg)](https://github.com/Leo-Cavalli/repo-visualizer)
 
 **Economize até 90% de tokens de leitura, elimine a adivinhação arquitetural e ative análise incremental instantânea ao programar com IA.**  
 O `repo-builder` é uma **Skill Open Source ultra-leve (~280 tokens)** para Agentes de IA (Google Antigravity, Gemini CLI, Claude Code, Cursor, Windsurf, Cline). Ele instrui a IA a anotar o código em tempo de escrita (*Write-Time*) com tags semânticas **`@arch:*`**, estado incremental **`@arch:status` (`pending` / `modified` → `read`)** e checagem de impacto transversal antes de alterar símbolos compartilhados.
@@ -60,12 +60,13 @@ git clone https://github.com/Leo-Cavalli/repo-builder.git ~/.agents/skills/repo-
 
 ---
 
-## 🤝 Ecossistema Completo de 4 Skills
+## 🤝 Ecossistema Completo de 5 Skills
 
-1. **[`repo-architect`](https://github.com/Leo-Cavalli/repo-architect):** Prevenção, Deep Modules, `.arch-fitness.json` e Validador CLI Dual-Axis.
+1. **[`repo-architect`](https://github.com/Leo-Cavalli/repo-architect):** Prevenção, Deep Modules, `.arch-fitness.json`, `i18n`, `Security by Design` e Validador CLI Dual-Axis.
 2. **`repo-builder`:** Indexação Write-Time (`@arch:*`), estado incremental e análise de impacto transversal.
 3. **[`repo-visualizer`](https://github.com/Leo-Cavalli/repo-visualizer):** Dashboard bilíngue (`EN`/`PT-BR`) C4 (C1–C4), DER, UML, arc42/PDF + Gerador Standalone de Prompt LLM.
 4. **[`repo-refactor`](https://github.com/Leo-Cavalli/repo-refactor):** Refatoração cirúrgica segura sob demanda em Ondas (`W0`–`W3`) com Testes de Caracterização e Fronteiras de Autonomia.
+5. **[`repo-security`](https://github.com/Leo-Cavalli/repo-security):** Auditor autônomo OWASP Web/LLM/Supply-Chain sob demanda, Threat Modeling STRIDE e Prompt Standalone de Remediação.
 
 ---
 
